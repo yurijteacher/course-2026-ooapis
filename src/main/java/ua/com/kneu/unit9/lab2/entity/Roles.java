@@ -6,7 +6,7 @@ import java.util.Set;
 public class Roles {
 
     private Long id;
-    private String name;
+    private String name; // USER, MANAGER, ADMIN
 
     private Set<Users> users =  new HashSet<>();
 
